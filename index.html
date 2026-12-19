@@ -8,12 +8,15 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nidhi Nikam | What I bring to the table">
 <meta property="og:description" content="Portfolio of Nidhi Nikam, Computer Engineering student. Skills, selected work and how I approach problems.">
-<meta name="theme-color" content="#F2EEE6">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2EEE6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14130F" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2317160F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23FBF8F1'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23B5472B'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js','sm');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- After you deploy: <meta property="og:image" content="https://YOUR-SITE/og.png"> (og.png is included, 1200x630) -->
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -25,17 +28,19 @@
   <div class="ctl">
     <span class="count" id="count" aria-hidden="true">01 / 05</span>
     <a class="btn solid" data-link="resume" rel="noopener">Resume</a>
-    <button class="btn" id="plain" type="button" aria-pressed="false">Plain view</button>
+    <button class="btn" id="plain" type="button" aria-pressed="false">Simple view</button>
   </div>
 </header>
 
 <div id="scroll">
-  <div class="snap" style="top:0"></div><div class="snap" style="top:100vh"></div><div class="snap" style="top:200vh"></div><div class="snap" style="top:300vh"></div><div class="snap" style="top:400vh"></div><div class="snap" style="top:500vh"></div>
+  <div class="snap" style="top:0"></div><div class="snap" style="top:80vh"></div><div class="snap" style="top:160vh"></div><div class="snap" style="top:240vh"></div><div class="snap" style="top:320vh"></div><div class="snap" style="top:400vh"></div>
 
   <div class="stage" id="stage">
     <h1 class="hero-h" id="hero"><span class="hl hl-l">What I<br> bring</span> <span class="hl hl-r">to the<br> <em>table.</em></span></h1>
+    <div class="hero-aside" id="aside"><p>Computer Engineering student exploring how data and technology solve real problems.</p><p class="stk">SQL &middot; Power BI &middot; MySQL &middot; React</p><a class="btn solid" href="#s2" data-go="3">See my work</a></div>
     <p class="hint" id="hint"><span>Scroll to pull up a chair</span><i aria-hidden="true"></i></p>
 
+    <p class="sr" id="live" role="status" aria-live="polite"></p>
     <div class="table" id="table"><span class="tsh" aria-hidden="true"></span>
       <svg class="rim" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="rimpath" d="M50 4a46 46 0 1 1 0 92a46 46 0 1 1 0 -92"/></defs><text textLength="288" lengthAdjust="spacing"><textPath href="#rimpath">WHAT I BRING TO THE TABLE &#10022; NIDHI NIKAM &#10022; WHAT I BRING TO THE TABLE &#10022; NIDHI NIKAM &#10022;</textPath></text></svg>
       <div class="hub" id="hub" role="img" aria-label="Nidhi Nikam"><span>NN</span></div>
@@ -65,7 +70,7 @@
         <!-- ADD A SKILL: copy one li. Use class "ln" on the em for things you are still learning. ADD A CATEGORY: copy one div.cat -->
         <div class="cols">
           <div class="cat"><h3>Database and querying</h3><ul class="menu">
-            <li>SQL<i></i><em>Using</em></li><li>MySQL<i></i><em>Using</em></li><li>MySQL Workbench<i></i><em>Using</em></li><li>Database Management Systems<i></i><em>Using</em></li></ul></div>
+            <li>SQL<i></i><em>Using</em></li><li>MySQL<i></i><em>Using</em></li><li>MySQL Workbench<i></i><em>Using</em></li><li>Relational database design<i></i><em>Using</em></li></ul></div>
           <div class="cat"><h3>Data and visualization</h3><ul class="menu">
             <li>Power BI<i></i><em>Using</em></li><li>Power Query<i></i><em>Using</em></li><li>Tableau<i></i><em class="ln">Learning</em></li></ul></div>
           <div class="cat"><h3>Development and tools</h3><ul class="menu">
@@ -80,18 +85,18 @@
         <div class="works">
           <article class="work" data-img="" data-gh="" data-demo="">
             <span class="wn">01</span>
+            <div class="wb"><h3>Skill Connect</h3><p class="tools">Java, Spring Boot, React, MySQL</p><p>A campus-oriented skill-sharing platform, built as a Computer Engineering development project. Full stack: Java and Spring Boot backend, React frontend, MySQL database.</p></div>
+            <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
+          </article><article class="work" data-img="" data-gh="" data-demo="">
+            <span class="wn">02</span>
             <div class="wb"><h3>BigMart Sales Analysis</h3><p class="tools">Power BI, Power Query</p><p>Worked with BigMartSales.csv and explored data transformation using Power Query as part of my Power BI learning and internship experience.</p></div>
             <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
           </article>
-          <article class="work" data-img="" data-gh="" data-demo="">
-            <span class="wn">02</span>
+          </article><article class="work" data-img="" data-gh="" data-demo="">
+            <span class="wn">03</span>
             <div class="wb"><h3>SQL and Database Practice</h3><p class="tools">MySQL, MySQL Workbench</p><p>Hands-on practice with database creation, table management, SQL queries, constraints and relationships.</p></div>
             <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
           </article>
-          <article class="work" data-img="" data-gh="" data-demo="">
-            <span class="wn">03</span>
-            <div class="wb"><h3>Skill Connect</h3><p class="tools">Java, Spring Boot, React, MySQL</p><p>A campus-oriented skill-sharing platform, built as a Computer Engineering development project.</p></div>
-            <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
           </article>
         </div>
       </section>
@@ -100,10 +105,10 @@
         <p class="eyebrow">04 &middot; Method &middot; The Method</p>
         <h2>Good work starts with good questions.</h2>
         <ol class="steps">
-          <li><strong>1</strong><h3>Discover</h3><p>Understand the problem, explore the idea and identify what needs to be solved.</p></li>
-          <li><strong>2</strong><h3>Explore</h3><p>Research, examine available information and find possible approaches.</p></li>
-          <li><strong>3</strong><h3>Build</h3><p>Turn ideas into practical solutions using suitable tools and technologies.</p></li>
-          <li><strong>4</strong><h3>Refine</h3><p>Test, analyze, improve and make the final result better.</p></li>
+          <li><strong>1</strong><h3>Discover</h3><p>Ask what the data or the user actually needs before opening any tool.</p></li>
+          <li><strong>2</strong><h3>Explore</h3><p>Poke around the dataset, try small queries, compare approaches.</p></li>
+          <li><strong>3</strong><h3>Build</h3><p>Clean with Power Query, model with SQL, ship with React. Pick the tool that fits.</p></li>
+          <li><strong>4</strong><h3>Refine</h3><p>Check the numbers, fix what is off, then polish the result.</p></li>
         </ol>
       </section>
 

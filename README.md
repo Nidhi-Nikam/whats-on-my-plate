@@ -29,4 +29,12 @@ Projects: in `index.html`, each `article.work` has `data-img`, `data-gh`, `data-
 - Mobile: table docks at the top as a semicircle, content below.
 
 ## Palette
-Ivory, ink, one terracotta accent. Edit tokens at the top of `style.css`.
+Ivory, ink, one terracotta accent. Dark mode follows the system setting automatically. Edit tokens at the top of `style.css`.
+
+## Notes
+- Scroll length per section is `U` in `script.js` (0.8 = 80% of a screen).
+- Table leans toward the cursor in the hero, rim text drifts slowly. Both stop with reduced-motion.
+- Open Graph image: `og.png` (1200x630) is included. After you deploy, uncomment the og:image line near the top of `index.html` and put your real site URL in it.
+
+## v5 changes
+Resume button on mobile, visible dark-mode table, project shots on mobile, stack line + button in hero, one smooth-scroll system, deep links (#work etc), tighter panels on short laptops, bigger small text, render loop sleeps when idle, strongest project first, copy tied to real tools.
