@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nidhi Nikam | What I bring to the table</title>
-<meta name="description" content="Portfolio of Nidhi Nikam, Computer Engineering student. Skills, selected work and how I approach problems.">
+<meta name="description" content="Portfolio of Nidhi Nikam, Computer Engineering student. Skills, projects and how I work.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Nidhi Nikam | What I bring to the table">
-<meta property="og:description" content="Portfolio of Nidhi Nikam, Computer Engineering student. Skills, selected work and how I approach problems.">
+<meta property="og:description" content="Portfolio of Nidhi Nikam, Computer Engineering student. Skills, projects and how I work.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F2EEE6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14130F" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2317160F'/%3E%3Ccircle cx='32' cy='32' r='15' fill='%23FBF8F1'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23B5472B'/%3E%3C/svg%3E">
-<script>document.documentElement.classList.add('js','sm');</script>
+<script>document.documentElement.classList.add('sm');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -28,16 +28,16 @@
   <div class="ctl">
     <span class="count" id="count" aria-hidden="true">01 / 05</span>
     <a class="btn solid" data-link="resume" rel="noopener">Resume</a>
+    <button class="btn" id="theme" type="button" aria-label="Switch colour theme">Theme</button>
     <button class="btn" id="plain" type="button" aria-pressed="false">Simple view</button>
   </div>
 </header>
 
 <div id="scroll">
-  <div class="snap" style="top:0"></div><div class="snap" style="top:80vh"></div><div class="snap" style="top:160vh"></div><div class="snap" style="top:240vh"></div><div class="snap" style="top:320vh"></div><div class="snap" style="top:400vh"></div>
 
   <div class="stage" id="stage">
     <h1 class="hero-h" id="hero"><span class="hl hl-l">What I<br> bring</span> <span class="hl hl-r">to the<br> <em>table.</em></span></h1>
-    <div class="hero-aside" id="aside"><p>Computer Engineering student exploring how data and technology solve real problems.</p><p class="stk">SQL &middot; Power BI &middot; MySQL &middot; React</p><a class="btn solid" href="#s2" data-go="3">See my work</a></div>
+    <div class="hero-aside" id="aside"><a class="btn solid hero-cta" href="#s2" data-go="3">See my work <span aria-hidden="true">↗</span></a><p class="hero-note">Things I&rsquo;ve learned, tried and made.</p></div>
     <p class="hint" id="hint"><span>Scroll to pull up a chair</span><i aria-hidden="true"></i></p>
 
     <p class="sr" id="live" role="status" aria-live="polite"></p>
@@ -48,85 +48,84 @@
 
     <main id="main">
       <section class="panel" id="s0" aria-label="About">
-        <p class="eyebrow">01 &middot; About &middot; The Mind</p>
-        <h2>A little about the mind behind the work.</h2>
+        <p class="eyebrow">01 &middot; About</p>
+        <h2>Hi, I&rsquo;m Nidhi.</h2>
         <div class="prose">
-          <p>I&rsquo;m Nidhi, a Computer Engineering student who enjoys exploring how technology and data can solve real-world problems.</p>
-          <p>I&rsquo;m curious about understanding things, experimenting with ideas and learning through hands-on projects.</p>
-          <p>I believe in staying curious, building consistently and turning ideas into something meaningful.</p>
+          <p>I’m a third-year Computer Engineering student at Smt. Indira Gandhi College of Engineering. I like databases and data analysis, and I like working out how a product is put together.</p>
+          <p>I learn by building things, breaking them, and finding out why. Right now I’m working on SQL and databases, and I still do some frontend.</p>
         </div>
         <dl class="facts">
           <div><dt>Education</dt><dd>Computer Engineering, third year. University of Mumbai.</dd></div>
           <div><dt>College</dt><dd>Smt. Indira Gandhi College of Engineering, Ghansoli</dd></div>
-          <div><dt>Graduating</dt><dd><span class="ph">[ADD: year]</span></dd></div>
+          <div><dt>Graduating</dt><dd>2028</dd></div>
           <div><dt>Interests</dt><dd>Data analytics, databases, business intelligence, technology</dd></div>
-          <div><dt>Certificate</dt><dd>NPTEL, Software Conceptual Design, IIT Bombay. Elite. <span class="ph">[ADD: dates]</span></dd></div>
+          <div><dt>Certificate</dt><dd>NPTEL Elite · Software Conceptual Design · IIT Bombay · Aug–Sep 2026</dd></div>
         </dl>
       </section>
 
       <section class="panel" id="s1" aria-label="Skills">
-        <p class="eyebrow">02 &middot; Skills &middot; The Mix</p>
-        <h2>Tools I work with.</h2>
+        <p class="eyebrow">02 &middot; Skills</p>
+        <h2>Things I reach for.</h2><p class="section-note">Tools I’ve used in coursework and projects. A few I’m still learning.</p>
         <!-- ADD A SKILL: copy one li. Use class "ln" on the em for things you are still learning. ADD A CATEGORY: copy one div.cat -->
         <div class="cols">
           <div class="cat"><h3>Database and querying</h3><ul class="menu">
-            <li>SQL<i></i><em>Using</em></li><li>MySQL<i></i><em>Using</em></li><li>MySQL Workbench<i></i><em>Using</em></li><li>Relational database design<i></i><em>Using</em></li></ul></div>
+            <li>SQL<i></i><em>Hands-on</em></li><li>MySQL<i></i><em>Hands-on</em></li><li>MySQL Workbench<i></i><em>Hands-on</em></li><li>Relational database design<i></i><em>Practising</em></li></ul></div>
           <div class="cat"><h3>Data and visualization</h3><ul class="menu">
-            <li>Power BI<i></i><em>Using</em></li><li>Power Query<i></i><em>Using</em></li><li>Tableau<i></i><em class="ln">Learning</em></li></ul></div>
+            <li>Power BI<i></i><em>Project use</em></li><li>Power Query<i></i><em>Project use</em></li><li>Tableau<i></i><em class="ln">Learning</em></li></ul></div>
           <div class="cat"><h3>Development and tools</h3><ul class="menu">
-            <li>HTML, CSS, JavaScript<i></i><em>Using</em></li><li>React<i></i><em class="ln">Learning</em></li><li>Git and GitHub<i></i><em>Using</em></li><li>VS Code<i></i><em>Using</em></li></ul></div>
+            <li>HTML, CSS, JavaScript<i></i><em>Project use</em></li><li>React<i></i><em class="ln">Learning</em></li><li>Git and GitHub<i></i><em>Using</em></li><li>VS Code<i></i><em>Using</em></li></ul></div>
         </div>
       </section>
 
-      <section class="panel" id="s2" aria-label="Selected work">
-        <p class="eyebrow">03 &middot; Work &middot; The Making</p>
-        <h2>Selected work.</h2>
+      <section class="panel" id="s2" aria-label="Work">
+        <p class="eyebrow">03 &middot; Work</p>
+        <h2>Projects.</h2><p class="section-note">Projects and practice exercises: what I built, what I used, what I learned.</p><div class="project-tools" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All work</button><button class="filter" data-filter="development" aria-pressed="false">Development</button><button class="filter" data-filter="analytics" aria-pressed="false">Analytics</button><button class="filter" data-filter="database" aria-pressed="false">Database</button></div>
         <!-- ADD A PROJECT: copy one article.work and edit. data-img = screenshot path or URL, data-gh = GitHub URL, data-demo = live demo URL. Leave empty to show placeholders / hide buttons. -->
         <div class="works">
-          <article class="work" data-img="" data-gh="" data-demo="">
+          <article class="work" data-category="development" data-img="" data-gh="" data-demo="">
             <span class="wn">01</span>
-            <div class="wb"><h3>Skill Connect</h3><p class="tools">Java, Spring Boot, React, MySQL</p><p>A campus-oriented skill-sharing platform, built as a Computer Engineering development project. Full stack: Java and Spring Boot backend, React frontend, MySQL database.</p></div>
+            <div class="wb"><h3>Skill Connect</h3><p class="tools">Java, Spring Boot, React, MySQL</p><p>A skill-sharing platform concept for students to swap what they know. I built the React interface and a Spring Boot API on MySQL. It taught me how to connect UI state to backend data and set up the database.</p></div>
             <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
-          </article><article class="work" data-img="" data-gh="" data-demo="">
+          </article><article class="work" data-category="analytics" data-img="" data-gh="" data-demo="">
             <span class="wn">02</span>
-            <div class="wb"><h3>BigMart Sales Analysis</h3><p class="tools">Power BI, Power Query</p><p>Worked with BigMartSales.csv and explored data transformation using Power Query as part of my Power BI learning and internship experience.</p></div>
+            <div class="wb"><h3>BigMart Sales Analysis</h3><p class="tools">Power BI, Power Query</p><p>Practice project on the BigMart sales dataset. I inspected the columns, cleaned and reshaped the data in Power Query, and saw how each transformation changes the report.</p></div>
             <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
           </article>
-          </article><article class="work" data-img="" data-gh="" data-demo="">
+          <article class="work" data-category="database" data-img="" data-gh="" data-demo="">
             <span class="wn">03</span>
-            <div class="wb"><h3>SQL and Database Practice</h3><p class="tools">MySQL, MySQL Workbench</p><p>Hands-on practice with database creation, table management, SQL queries, constraints and relationships.</p></div>
+            <div class="wb"><h3>SQL and Database Practice</h3><p class="tools">MySQL, MySQL Workbench</p><p>MySQL exercises: creating databases and tables, filtering, joins, constraints, schema changes and basic CRUD.</p></div>
             <div class="thumb"><span class="ph">[ADD: screenshot]</span></div>
-          </article>
           </article>
         </div>
       </section>
 
       <section class="panel" id="s3" aria-label="Method">
-        <p class="eyebrow">04 &middot; Method &middot; The Method</p>
-        <h2>Good work starts with good questions.</h2>
+        <p class="eyebrow">04 &middot; Method</p>
+        <h2>How I get from stuck to working.</h2><p class="section-note">Not a formula. Just what I usually do when I’m stuck or learning something new.</p>
         <ol class="steps">
-          <li><strong>1</strong><h3>Discover</h3><p>Ask what the data or the user actually needs before opening any tool.</p></li>
-          <li><strong>2</strong><h3>Explore</h3><p>Poke around the dataset, try small queries, compare approaches.</p></li>
-          <li><strong>3</strong><h3>Build</h3><p>Clean with Power Query, model with SQL, ship with React. Pick the tool that fits.</p></li>
-          <li><strong>4</strong><h3>Refine</h3><p>Check the numbers, fix what is off, then polish the result.</p></li>
+          <li><strong>01</strong><h3>Get the question straight</h3><p>I write down what the feature or analysis needs to do before choosing a tool. It saves me from building around a guess.</p></li>
+          <li><strong>02</strong><h3>Make a small test</h3><p>I try a query, a component or a small sample first. It is easier to spot a wrong assumption when the problem is still small.</p></li>
+          <li><strong>03</strong><h3>Build in pieces</h3><p>I split the work into parts I can check: data shape, interface, connection and expected result.</p></li>
+          <li><strong>04</strong><h3>Check what happened</h3><p>I compare the output with what I expected, trace the part that went wrong, and clean it up once it works.</p></li>
         </ol>
       </section>
 
       <section class="panel" id="s4" aria-label="Contact">
-        <p class="eyebrow">05 &middot; Contact &middot; The Meet</p>
-        <h2>Let&rsquo;s make something meaningful.</h2>
-        <p class="lead">Have an opportunity, interesting idea or project in mind? I&rsquo;d love to hear about it.</p>
+        <p class="eyebrow">05 &middot; Contact</p>
+        <h2>Want to talk?</h2>
+        <p class="lead">I’m looking for database, data analytics and development internships. Happy to talk about projects or technical questions too.</p>
         <div class="mailrow"><span class="mail" id="em"><span class="ph">[ADD: your email]</span></span><button class="btn solid" id="cp" type="button" hidden>Copy email</button></div>
         <div class="tiles">
           <a class="tile" data-link="linkedin" data-name="LinkedIn" rel="noopener"><b>LinkedIn</b><small></small></a>
           <a class="tile" data-link="github" data-name="GitHub" rel="noopener"><b>GitHub</b><small></small></a>
-          <a class="tile" data-link="resume" data-name="Resume" rel="noopener"><b>Resume</b><small></small></a>
         </div>
         <p class="foot">&copy; 2026 Nidhi Nikam</p>
       </section>
     </main>
+    <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑ <span>Back to top</span></button>
   </div>
 </div>
+<dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle"><button class="dialog-close" id="dialogClose" type="button" aria-label="Close project preview">×</button><p class="eyebrow">PROJECT NOTES</p><h2 id="dialogTitle">Project</h2><div id="dialogBody"></div><div class="lks" id="dialogLinks"></div></dialog>
 <script src="script.js"></script>
 </body>
 </html>
