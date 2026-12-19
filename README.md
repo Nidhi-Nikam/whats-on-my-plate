@@ -5,15 +5,14 @@ Personal portfolio built around one idea: **what I bring to the table**. The rou
 ## Built with
 
 - HTML, CSS and vanilla JavaScript
-- Instrument Serif + Inter
+- Space Grotesk + Inter + JetBrains Mono
 - CSS custom properties for colour themes
 - Native dialog for project previews
 
 ## Features
 
-- Circular, scroll-driven section navigation
+- Circular, scroll-driven vinyl navigation on a 12-column technical-editorial layout
 - Keyboard navigation with left/right arrow keys
-- Simple stacked view for a more conventional reading experience
 - Manual light/dark theme switch, with system theme as the default
 - Project filters for development, analytics and database work
 - Project preview dialogs
